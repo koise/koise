@@ -1,76 +1,158 @@
-<div align="center">
+<a href="https://koisjesun.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Bart Jason Edades: full-stack web and mobile developer" src="./assets/banner-dark.svg" width="100%">
+  </picture>
+</a>
 
-<picture>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=500&height=60&lines=const+dev+%3D+%22bart+jason+edades%22;specialization+%3D+%22full-stack+web+developer+and+mobile+developer%22" alt="Typing SVG"/>
-</picture>
+<p align="center">
+  <a href="https://koisjesun.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-koisjesun.vercel.app-0d1117?style=flat-square&logo=vercel&logoColor=white&labelColor=30363d" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/bart-jason-guevarra-edades-a3a2993a5/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=30363d" alt="LinkedIn"></a>
+  <a href="mailto:wbartjason@gmail.com"><img src="https://img.shields.io/badge/Email-wbartjason%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=30363d" alt="Email"></a>
+  <a href="https://www.facebook.com/k4hel.1/"><img src="https://img.shields.io/badge/Facebook-k4hel.1-1877F2?style=flat-square&logo=facebook&logoColor=white&labelColor=30363d" alt="Facebook"></a>
+</p>
 
-<br/>
+<br>
 
-<picture>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2000&pause=800&color=8B949E&center=true&vCenter=true&width=500&height=25&lines=Laravel+%C2%B7+React+%C2%B7+Vue+%C2%B7+Node+%C2%B7+Flutter+%C2%B7+MySQL;building+production+systems+that+scale;antipolo%2C+ph+%E2%80%94+open+to+opportunities" alt="Subtitle"/>
-</picture>
+I build production systems for real organizations: HR platforms, recruitment portals and government management systems, mostly with **Laravel** and **React/Vue**. I also ship mobile apps in **Kotlin**, **Flutter** and **Swift**. Right now I'm a **Junior System Developer at Transcend Enterprise Solutions**.
 
-<br/><br/>
+- **Now:** building internal and client systems at Transcend
+- **Spoke at:** *Code the Laravel Way* (Nov 2025), on Laravel best practices
+- **Track record:** 10+ shipped projects and 8 certifications
+- **Open to:** full-stack and mobile roles, freelance work and collaborations
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bart-jason-guevarra-edades-a3a2993a5/)
-[![Facebook](https://img.shields.io/badge/Facebook-k4hel.1-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/k4hel.1/)
-[![Email](https://img.shields.io/badge/Email-wbartjason%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wbartjason@gmail.com)
+<br>
 
-</div>
+## Featured work
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://koisjesun.vercel.app/">CDC HRIS</a></h3>
+      Human resource information system for the Clark Development Corporation.
+      <br><br>
+      <code>Laravel</code> <code>Blade</code> <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://koisjesun.vercel.app/">CDC Jobseeker</a></h3>
+      Job portal and recruitment application for the Clark Development Corporation.
+      <br><br>
+      <code>Laravel</code> <code>Vue</code> <code>MySQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://koisjesun.vercel.app/">NYC PYDI</a></h3>
+      Management system for the National Youth Commission's Youth Development Indicator.
+      <br><br>
+      <code>Laravel</code> <code>Blade</code> <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/koise/GzingApp">Gzing App</a></h3>
+      Smart navigation app with real-time traffic, SOS alerts and route planning.
+      <br><br>
+      <code>Kotlin</code> <code>Laravel</code> <code>Mapbox</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://playbright.vercel.app">PlayBright</a></h3>
+      Interactive learning platform for special learners.
+      <br><br>
+      <code>React</code> <code>Express</code> <code>Firebase</code> <code>SCSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/koise/re_technomatch">TechnoMatch</a></h3>
+      Gamified programming quiz and live coding challenge platform.
+      <br><br>
+      <code>React</code> <code>Monaco</code> <code>Judge0</code> <code>Socket.io</code>
+    </td>
+  </tr>
+</table>
 
-<details open>
-<summary><b>⚙️ stack</b></summary>
-<br/>
+<sub>More projects, including <a href="https://github.com/koise/gracious">Gracious Smile Dental</a>, Royal Global Food (Shopify) and Eye in the Sky, are on <a href="https://koisjesun.vercel.app/">my portfolio →</a></sub>
 
-**frontend**&nbsp;
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-4e56a6?style=flat-square&logo=livewire&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+<br>
 
-**backend**&nbsp;
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-ffffff?style=flat-square&logo=express&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+## Stack
 
-**mobile**&nbsp;
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+<table>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vue,alpinejs,tailwind,js,html,css,sass&theme=light">
+        <img alt="React, Vue, Alpine.js, Tailwind, JavaScript, HTML, CSS, Sass" src="https://skillicons.dev/icons?i=react,vue,alpinejs,tailwind,js,html,css,sass&theme=dark" height="40">
+      </picture>
+      <br><sub>plus Livewire and Liquid (Shopify)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=laravel,php,nodejs,express,py&theme=light">
+        <img alt="Laravel, PHP, Node.js, Express, Python" src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,py&theme=dark" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin,flutter,dart,swift,androidstudio&theme=light">
+        <img alt="Kotlin, Flutter, Dart, Swift, Android Studio" src="https://skillicons.dev/icons?i=kotlin,flutter,dart,swift,androidstudio&theme=dark" height="40">
+      </picture>
+      <br><sub>plus React Native</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase,sqlite&theme=light">
+        <img alt="MySQL, PostgreSQL, Firebase, Supabase, SQLite" src="https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase,sqlite&theme=dark" height="40">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Also</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,java,wordpress,git,postman&theme=light">
+        <img alt="C, C++, C#, .NET, Java, WordPress, Git, Postman" src="https://skillicons.dev/icons?i=c,cpp,cs,dotnet,java,wordpress,git,postman&theme=dark" height="40">
+      </picture>
+    </td>
+  </tr>
+</table>
 
-**databases**&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+<br>
 
-**other languages**&nbsp;
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+## Journey
 
-</details>
+| When | What |
+| :-- | :-- |
+| **2026, now** | Junior System Developer at **Transcend Enterprise Solutions** |
+| 2026 | Software Engineering Intern at Transcend (WordPress and full stack) |
+| Nov 2025 | Guest speaker at *Code the Laravel Way* |
+| 2024 | Shopify admin assistant and web builder |
+| Sep 2023 | Started freelance development |
+| Aug 2022 | `console.log("Hello, World!")` |
 
----
+<br>
 
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=koise&theme=transparent&hide_border=true&ring=58a6ff&fire=ff6b6b&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&stroke=30363d" width="480"/>
+## Activity
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=koise&hide_border=true&background=FFFFFF00&ring=0969da&fire=cf222e&currStreakLabel=0969da&sideLabels=59636e&dates=59636e&currStreakNum=1f2328&sideNums=1f2328&stroke=d0d7de">
+    <img alt="GitHub contribution streak for koise" src="https://streak-stats.demolab.com?user=koise&hide_border=true&background=FFFFFF00&ring=58a6ff&fire=ff7b72&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&stroke=30363d" width="560">
+  </picture>
+</p>
 
----
+<br>
 
-<div align="center">
-<sub>always building · always shipping · <a href="https://koisjesun.vercel.app/">see the work →</a></sub>
-</div>
+<p align="center">
+  <sub>always building · always shipping · <a href="https://koisjesun.vercel.app/">see the work →</a></sub>
+</p>
