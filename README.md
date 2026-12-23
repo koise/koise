@@ -15,9 +15,9 @@
 
 <br>
 
-I build production systems for real organizations: HR platforms, recruitment portals and government management systems, mostly with **Laravel** and **React/Vue**. I also ship mobile apps in **Kotlin**, **Flutter** and **Swift**. Right now I'm a **Junior System Developer at Transcend Enterprise Solutions**.
+I build production systems for real organizations: HR platforms, recruitment portals and government management systems, mostly with **Laravel** and **React/Vue**. I also ship mobile apps in **Kotlin**, **Flutter** and **Swift**. Right now I'm a **Software Engineer**.
 
-- **Now:** building internal and client systems at Transcend
+- **Now:** building internal and client systems at Various Company
 - **Spoke at:** *Code the Laravel Way* (Nov 2025), on Laravel best practices
 - **Track record:** 10+ shipped projects and 8 certifications
 - **Open to:** full-stack and mobile roles, freelance work and collaborations
@@ -133,7 +133,7 @@ I build production systems for real organizations: HR platforms, recruitment por
 
 | When | What |
 | :-- | :-- |
-| **2026, now** | Junior System Developer at **Transcend Enterprise Solutions** |
+| **2026, now** | Software Engineer at Various Company|
 | 2026 | Software Engineering Intern at Transcend (WordPress and full stack) |
 | Nov 2025 | Guest speaker at *Code the Laravel Way* |
 | 2024 | Shopify admin assistant and web builder |
